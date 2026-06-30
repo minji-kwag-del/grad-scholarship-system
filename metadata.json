@@ -1,0 +1,6 @@
+{
+  "name": "대학원 연구조교 장학금 배정 관리 시스템",
+  "description": "교원별 실적 및 지도학생 수 데이터를 기반으로 연구조교 장학금 배정 비율을 자동 계산하고, 행정직원·학과·교원에게 맞춤형 리포트 및 조회 기능을 제공하는 관리 시스템",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
